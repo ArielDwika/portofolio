@@ -24,14 +24,14 @@ const projectsData = {
             }
         ]
     },
-    "smart-room": {
-        title: "Smart Room Controller",
+    "smart-entrance": {
+        title: "Smart Entrance",
         role: "Embedded & IoT Developer",
         date: "2025",
-        tags: ["ESP32", "C++", "MQTT", "Web Dashboard"],
-        github: "https://github.com/username/smart-room",
+        tags: ["ESP32", "C++", "WebSocket", "Web Dashboard"],
+        github: "",
         demo: "",
-        overview: "Sistem otomasi dan kendali perangkat elektronik ruangan jarak jauh menggunakan mikrokontroler ESP32 dan protokol MQTT, dilengkapi dengan pemantauan konsumsi daya listrik secara real-time.",
+        overview: "Sistem otomasi dan kendali perangkat elektronik ruangan jarak jauh menggunakan mikrokontroler ESP32 dan protokol WebSocket, dilengkapi dengan pemantauan konsumsi daya listrik secara real-time.",
         features: [
             "Kontrol sakelar lampu dan pendingin ruangan melalui dashboard web.",
             "Monitoring arus dan daya listrik secara real-time dengan peringatan beban berlebih.",
@@ -39,8 +39,20 @@ const projectsData = {
         ],
         gallery: [
             {
-                src: "assets/smartroom-1.jpg",
-                caption: "Prototipe rangkaian mikrokontroler ESP32 dan sensor arus."
+                src: "assets/SmartEntrance1.jpeg",
+                caption: "Dokumentasi kelompok."
+            },
+            {
+                src: "assets/SmartEntrance2.jpeg",
+                caption: "Pendeteksi okupansi."
+            },
+            {
+                src: "assets/SmartEntrance3.jpeg",
+                caption: "Tampilan radar LCD."
+            },
+            {
+                src: "assets/SmartEntrance4.jpeg",
+                caption: "Sensor suhu dan relay untuk kipas dan lampu."
             }
         ]
     },
