@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi Projek | Ariel Dwika Nugraha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Portofolio<span>.</span></a>
+            <nav class="nav-links">
+                <a href="index.html#projek" class="btn-back">
+                    <i data-lucide="arrow-left"></i> Kembali ke Beranda
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container detail-container" id="projectDetailContainer">
+            <!-- Konten akan dimuat otomatis oleh JavaScript -->
+        </div>
+    </main>
+
+    <!-- Modal Lightbox untuk Memperbesar Gambar Dokumentasi -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+        <img src="" alt="Preview Dokumentasi" id="lightboxImg">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ariel Dwika Nugraha. Dibuat dengan HTML & CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Memuat data projek -->
+    <script src="projects-data.js"></script>
+    <script>
+        // Ambil parameter ?id= dari URL
+        const params = new URLSearchParams(window.location.search);
+        const projectId = params.get('id');
+        const project = projectsData[projectId];
+        const container = document.getElementById('projectDetailContainer');
+
+        if (project) {
+            document.title = `${project.title} | Dokumentasi Projek`;
+
+            const tagsHtml = project.tags.map(tag => `<span>${tag}</span>`).join('');
+            const featuresHtml = project.features.map(item => `<li>${item}</li>`).join('');
+            
+            const galleryHtml = project.gallery.map(img => `
+                <figure class="doc-item" onclick="openLightbox('${img.src}', '${img.caption.replace(/'/g, "\\'")}')">
+                    <div class="doc-img-wrapper">
+                        <img src="${img.src}" alt="${img.caption}" onerror="this.src='https://placehold.co/800x500/eff6ff/2563eb?text=Dokumentasi+Projek'">
+                    </div>
+                    <figcaption>${img.caption}</figcaption>
+                </figure>
+            `).join('');
+
+            const demoBtn = project.demo && project.demo !== "#" 
+                ? `<a href="${project.demo}" target="_blank" class="btn btn-primary"><i data-lucide="external-link"></i> Lihat Live Demo</a>` 
+                : '';
+
+            container.innerHTML = `
+                <div class="detail-header">
+                    <div class="tags">${tagsHtml}</div>
+                    <h1>${project.title}</h1>
+                    <div class="detail-meta">
+                        <span><i data-lucide="briefcase"></i> Peran: <strong>${project.role}</strong></span>
+                        <span><i data-lucide="calendar"></i> Waktu: <strong>${project.date}</strong></span>
+                    </div>
+                    <div class="hero-actions" style="margin-top: 24px;">
+                        <a href="${project.github}" target="_blank" class="btn btn-outline">
+                            <i data-lucide="github"></i> Kode Sumber
+                        </a>
+                        ${demoBtn}
+                    </div>
+                </div>
+
+                <div class="detail-body card">
+                    <h2>Deskripsi & Latar Belakang</h2>
+                    <p>${project.overview}</p>
+
+                    <h2 style="margin-top: 28px;">Fitur & Kontribusi Utama</h2>
+                    <ul class="feature-list">
+                        ${featuresHtml}
+                    </ul>
+                </div>
+
+                <div class="detail-gallery-section">
+                    <h2>Galeri & Dokumentasi Pendukung</h2>
+                    <p class="subtitle">Klik pada gambar untuk memperbesar tampilan dokumentasi.</p>
+                    <div class="doc-grid">
+                        ${galleryHtml}
+                    </div>
+                </div>
+            `;
+        } else {
+            container.innerHTML = `
+                <div class="card" style="text-align: center; padding: 48px;">
+                    <h2>Projek Tidak Ditemukan</h2>
+                    <p style="margin: 12px 0 24px; color: var(--text-muted);">Maaf, data dokumentasi projek yang Anda cari tidak tersedia.</p>
+                    <a href="index.html#projek" class="btn btn-primary">Kembali ke Daftar Projek</a>
+                </div>
+            `;
+        }
+
+        lucide.createIcons();
+
+        // Fungsi Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+
+        function openLightbox(src, caption) {
+            lightboxImg.src = src;
+            lightboxCaption.textContent = caption;
+            lightbox.classList.add('active');
+        }
+
+        document.getElementById('lightboxClose').addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) lightbox.classList.remove('active');
+        });
+    </script>
+</body>
+</html>

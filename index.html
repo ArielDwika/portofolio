@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Nama Lengkap Anda</title>
+    <!-- Menghubungkan ke file CSS terpisah -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Portofolio<span>.</span></a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#tentang">Tentang</a>
+                <a href="#pengalaman">Pengalaman</a>
+                <a href="#projek">Projek</a>
+                <a href="#kontak" class="btn-nav">Kontak</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Biodata Singkat -->
+        <section id="tentang" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Mechatronics & AI Enthusiast</span>
+                    <h1>Halo, saya <span class="highlight">Ariel Dwika Nugraha</span></h1>
+                    <p class="hero-desc">
+                        Mahasiswa Mekatronika dan Kecerdasan Buatan angkatan 2024 dengan fokus pada pengembangan sistem tertanam, otomasi, dan tata kelola organisasi. Berpengalaman memimpin badan legislatif mahasiswa dan membangun solusi berbasis teknologi.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projek" class="btn btn-primary">Lihat Projek</a>
+                        <a href="assets/cv-anda.pdf" target="_blank" class="btn btn-outline">
+                            <i data-lucide="download"></i> Unduh CV
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="profile-card">
+                        <!-- Ganti div placeholder ini dengan tag <img> di bawah jika foto sudah siap -->
+                       <img src="assets/FotoProfil.jpeg" alt="Foto Profil" class="profile-img">
+                        <!-- <img src="assets/profil.jpg" alt="Foto Profil" class="profile-img"> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pengalaman Organisasi & Kerja -->
+        <section id="pengalaman" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Pengalaman</h2>
+                    <p>Perjalanan kepemimpinan organisasi dan kontribusi profesional.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Item Pengalaman 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Chairman of the Legislative Body</h3>
+                                    <span class="org-name">HIMATRONIKA-AI</span>
+                                </div>
+                                <span class="date-badge">2025 - Sekarang</span>
+                            </div>
+                            <p>
+                                Memimpin fungsi legislatif organisasi, mengawasi tata kelola, perumusan kebijakan, serta memastikan akuntabilitas badan eksekutif di lingkungan mahasiswa Mekatronika dan AI.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pengalaman 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Legal Department Specialist</h3>
+                                    <span class="org-name">DPM REMA UPI BUMI SILIWANGI</span>
+                                </div>
+                                <span class="date-badge">Sep 2025 - Dec 2025</span>
+                            </div>
+                            <p>
+                                Memimpin fungsi legislatif organisasi, mengawasi tata kelola, perumusan kebijakan, serta memastikan akuntabilitas badan eksekutif di lingkungan mahasiswa Mekatronika dan AI.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pengalaman 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Legislative Resource Development (PSDL)</h3>
+                                    <span class="org-name">HIMATRONIKA-AI</span>
+                                </div>
+                                <span class="date-badge">2024 - 2025</span>
+                            </div>
+                            <p>
+                                Merancang program pelatihan kepemimpinan, memfasilitasi diskusi kebijakan, dan meningkatkan kapasitas legislatif anggota himpunan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item Pengalaman 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Frontend Developer</h3>
+                                    <span class="org-name">KUTABACA</span>
+                                </div>
+                                <span class="date-badge">2025 - Sekarang</span>
+                            </div>
+                            <p>
+                                Memimpin fungsi legislatif organisasi, mengawasi tata kelola, perumusan kebijakan, serta memastikan akuntabilitas badan eksekutif di lingkungan mahasiswa Mekatronika dan AI.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projek -->
+        <section id="projek" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projek Pilihan</h2>
+                    <p>Klik pada projek untuk melihat dokumentasi, arsitektur, dan detail pendukungnya.</p>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Projek 1 -->
+                    <article class="card project-card">
+                        <a href="project-detail.html?id=kutabaca" class="project-thumb">
+                            <img src="assets/Kutabaca1.jpeg" alt="KUTABACA" class="profile-img">
+                        </a>
+                        <div class="project-body">
+                            <div class="tags">
+                                <span>CodeIgniter 4</span>
+                                <span>HTML/CSS</span>
+                                <span>MySQL</span>
+                            </div>
+                            <h3><a href="project-detail.html?id=kutabaca">Offline Digital Library: KUTABACA</a></h3>
+                            <p>Perpustakaan digital offline yang memungkinkan akses ke koleksi buku dan jurnal secara independen dari koneksi internet.</p>
+                            <div class="project-links">
+                                <a href="project-detail.html?id=kutabaca" class="link-detail"><i data-lucide="folder-open"></i> Lihat Dokumentasi</a>
+                                <a href="https://github.com/username" target="_blank"><i data-lucide="github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projek 2 -->
+                    <article class="card project-card">
+                        <a href="project-detail.html?id=smart-room" class="project-thumb">
+                            <i data-lucide="bot"></i>
+                        </a>
+                        <div class="project-body">
+                            <div class="tags">
+                                <span>ESP32</span>
+                                <span>C++</span>
+                                <span>MQTT</span>
+                            </div>
+                            <h3><a href="project-detail.html?id=smart-room">Smart Room Controller</a></h3>
+                            <p>Sistem kendali perangkat elektronik ruangan jarak jauh dengan pemantauan konsumsi daya melalui antarmuka web.</p>
+                            <div class="project-links">
+                                <a href="project-detail.html?id=smart-room" class="link-detail"><i data-lucide="folder-open"></i> Lihat Dokumentasi</a>
+                                <a href="https://github.com/username" target="_blank"><i data-lucide="github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projek 3 -->
+                    <article class="card project-card">
+                        <a href="project-detail.html?id=portal-aspirasi" class="project-thumb">
+                            <i data-lucide="globe"></i>
+                        </a>
+                        <div class="project-body">
+                            <div class="tags">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <h3><a href="project-detail.html?id=portal-aspirasi">Portal Aspirasi Mahasiswa</a></h3>
+                            <p>Platform web untuk menampung dan melacak tindak lanjut aspirasi mahasiswa secara transparan.</p>
+                            <div class="project-links">
+                                <a href="project-detail.html?id=portal-aspirasi" class="link-detail"><i data-lucide="folder-open"></i> Lihat Dokumentasi</a>
+                                <a href="https://github.com/username" target="_blank"><i data-lucide="github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="section bg-alt">
+            <div class="container contact-container">
+                <div class="section-header">
+                    <h2>Mari Terhubung</h2>
+                    <p>Terbuka untuk diskusi projek, kolaborasi organisasi, maupun peluang kerja sama.</p>
+                </div>
+
+                <div class="social-grid">
+                    <a href="mailto:dwikaariel23@gmail.com" class="social-card">
+                        <i data-lucide="mail"></i>
+                        <span>Email</span>
+                        <small>dwikaariel23@gmail.com</small>
+                    </a>
+                    <a href="https://linkedin.com/in/arieldwika" target="_blank" class="social-card">
+                        <i data-lucide="linkedin"></i>
+                        <span>LinkedIn</span>
+                        <small>www.linkedin.com/in/arieldwika</small>
+                    </a>
+                    <a href="https://github.com/ArielDwika" target="_blank" class="social-card">
+                        <i data-lucide="github"></i>
+                        <span>GitHub</span>
+                        <small>@ArielDwika</small>
+                    </a>
+                    <a href="https://instagram.com/dwikariel" target="_blank" class="social-card">
+                        <i data-lucide="instagram"></i>
+                        <span>Instagram</span>
+                        <small>@dwikariel</small>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ariel Dwika Nugraha. Dibuat dengan HTML & CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Toggle menu mobile
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Tutup menu saat link diklik (tampilan mobile)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
