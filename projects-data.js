@@ -56,23 +56,31 @@ const projectsData = {
             }
         ]
     },
-    "portal-aspirasi": {
-        title: "Portal Aspirasi Mahasiswa",
-        role: "Fullstack Web Developer",
-        date: "2024",
-        tags: ["HTML/CSS", "JavaScript", "PHP"],
-        github: "https://github.com/username/portal-aspirasi",
+    "tongkat-tunanetra": {
+        title: "Tongkat Tunanetra Cerdas",
+        role: "Embedded & IoT Developer",
+        date: "2025",
+        tags: ["Arduino Uno", "C++", "Arduino IDE"],
+        github: "",
         demo: "#",
-        overview: "Platform web untuk menampung, memverifikasi, dan melacak tindak lanjut aspirasi mahasiswa kepada badan legislatif dan eksekutif secara transparan.",
+        overview: "Tongkat pintar untuk membantu tunanetra dalam navigasi dan keamanan.",
         features: [
-            "Formulir pengajuan aspirasi anonim maupun terverifikasi.",
-            "Pelacakan status tindak lanjut aspirasi (Diterima, Dibahas, Selesai).",
-            "Rekapitulasi data aspirasi untuk bahan rapat dengar pendapat."
+            "Sistem navigasi berbasis sensor untuk mendeteksi hambatan di sekitar pengguna.",
+            "Fitur pemberitahuan suara untuk memberi tahu pengguna tentang objek di dekat mereka.",
+            "Desain ergonomis dan tahan banting untuk memastikan kenyamanan penggunaan jangka panjang."
         ],
         gallery: [
             {
-                src: "assets/aspirasi-1.jpg",
-                caption: "Halaman pelacakan status aspirasi mahasiswa."
+                src: "assets/TongkatTunanetra1.jpeg",
+                caption: "Dokumentasi kelompok dan alat."
+            },
+            {
+                src: "assets/TongkatTunanetra2.jpeg",
+                caption: "Dokumentasi kelompok dan alat."
+            },
+            {
+                src: "assets/TongkatTunanetra3.jpeg",
+                caption: "Wiring diagram."
             }
         ]
     }
